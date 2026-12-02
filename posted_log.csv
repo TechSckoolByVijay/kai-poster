@@ -141,3 +141,4 @@ time,file,platform,result
 2026-12-02T03:13:05,023_KP4.mp4,youtube,"FAILED <HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'locationType': 'other'}]\">"
 2026-12-02T03:14:38,023_KP4.mp4,instagram,"instagram media id 18389474986238236"
 2026-12-02T03:14:40,023_KP4.mp4,instagram_comment,"comment id 18108432401567064"
+2026-12-02T18:42:24,023_KP4.mp4,youtube,"https://youtube.com/shorts/sWbBlGIlBK4"

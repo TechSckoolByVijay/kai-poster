@@ -1,0 +1,19 @@
+{
+  "episode": "GI1-model-agnostic",
+  "ig_caption": "A real interview question: how do you make your AI app model agnostic? 🤖\n\n\"We use LangChain\" is not an answer. That's a library.\n\nWhat they want to hear:\n→ the app code never calls a model directly\n→ it calls ONE interface\n→ which model sits behind it is configuration\n\nReal demo: same script, same question. qwen2.5 3B answers. I change one environment variable → llama3.2 1B answers. Zero lines of code changed.\n\nIn production, add:\n✅ a timeout\n✅ a fallback model\n✅ an eval set, to prove the new model is as good\n\nSwap with config. Prove with evals.\n\nHow would you answer it? Comment below, I reply to every one.\n\n#genai #devops #llmops #aiengineering #techinterview",
+  "yt_title": "How to make an AI app model agnostic | GenAI Interview #1",
+  "yt_description": "Interview question for DevOps / platform engineers in the GenAI era: how do you make your AI app model agnostic?\nAnswer: the app calls one interface; the model is configuration (env var / config). Real demo with two local models (qwen2.5:3b and llama3.2:1b via Ollama's OpenAI-compatible API): one env var changes the model, zero code changes. In production add a timeout, a fallback model and an eval set.\n\nGenAI Interview: real GenAI questions for DevOps engineers.\n#genai #llmops #devops",
+  "yt_tags": [
+    "model agnostic",
+    "llm abstraction",
+    "genai interview questions",
+    "llmops",
+    "devops genai",
+    "ai engineer interview",
+    "openai compatible api",
+    "ollama",
+    "llm fallback",
+    "llm evals"
+  ],
+  "first_comment": "Which model is your team locked into right now? 👀 I reply to every comment.\n\nA GenAI interview question every few days. Follow so you don't miss the next one 🔔"
+}

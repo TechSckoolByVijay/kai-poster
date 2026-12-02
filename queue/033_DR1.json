@@ -1,0 +1,19 @@
+{
+  "episode": "DR1-big-traffic-day",
+  "ig_caption": "Your app has a big sale tomorrow. Ten times the traffic. What do you do? 🛒\n\nA real interview question, and \"add more servers\" is not the answer.\n\nAnswer in layers:\n1️⃣ Load test at 10x and find the bottleneck (usually the database, not the app)\n2️⃣ Scale the stateless parts BEFORE the peak, not during it\n3️⃣ Cache what doesn't change: product pages and images on a CDN\n4️⃣ Queue the orders, so a spike waits instead of crashing checkout\n5️⃣ Plan for failure: rate limits + a switch to turn off non-critical features\n\nTest. Scale. Cache. Queue. Fall back.\n\nSave this for your next system design round. What would you add? 👇\n\n#systemdesign #devops #sre #scalability #techinterview",
+  "yt_title": "System design: app ready for 10x traffic | System Design Round #1",
+  "yt_description": "System design interview question: your app gets 10x traffic tomorrow (a big sale). What do you do?\nLayered answer: 1) load test at 10x and find the bottleneck (often the database), 2) scale stateless parts before the peak, 3) cache static content on a CDN, 4) queue orders so spikes wait instead of crashing checkout, 5) rate limits and a kill switch for non-critical features.\n\nSystem Design Round: real design-round questions, answered in under a minute.\n#systemdesign #devops #sre",
+  "yt_tags": [
+    "system design interview",
+    "scalability",
+    "high traffic",
+    "load testing",
+    "autoscaling",
+    "cdn caching",
+    "message queue",
+    "rate limiting",
+    "devops interview",
+    "sre interview"
+  ],
+  "first_comment": "What breaks FIRST in your app at 10x traffic? 👇 I reply to every comment.\n\nA new design round every few days. Follow so you don't miss it 🔔"
+}

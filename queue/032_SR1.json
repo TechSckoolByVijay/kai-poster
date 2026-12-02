@@ -1,0 +1,18 @@
+{
+  "episode": "SR1-pods-evicted",
+  "ig_caption": "Pods keep getting EVICTED. A real interview question: why, and how do you fix it? 🔥\n\nReal run on a local kind cluster. kubectl describe gives the reason:\n\"Pod ephemeral local storage usage exceeds the total limit of containers 50Mi.\"\nThe app wrote 80Mi of temp files to the container's own disk.\n\nWhy: the kubelet protects the node. It evicts pods when the node runs low on memory or disk, or when a pod crosses its storage limit. Pods without requests go first.\n\nThe fix:\n✅ requests + limits for memory AND ephemeral-storage\n✅ logs to stdout, not a file\n✅ big temp data on a real volume\n✅ clean up: evicted pods stay until you delete them\n\nEvicted is not a crash. It's the node protecting itself.\n\nSend this to someone with a Kubernetes interview coming up.\n\n#kubernetes #k8s #devops #sre #techinterview",
+  "yt_title": "Kubernetes pods evicted: why and how to fix | Scenario Round #1",
+  "yt_description": "Real run on a local kind cluster: a pod writes 80Mi of temp data with an ephemeral-storage limit of 50Mi. The kubelet evicts it: \"Pod ephemeral local storage usage exceeds the total limit of containers 50Mi\".\nWhy pods get evicted: node pressure (memory, disk) or a pod crossing its storage limit; pods without requests go first.\nFix: requests + limits for memory and ephemeral-storage, logs to stdout, temp data on a volume, then clean up: kubectl delete pod --field-selector=status.phase=Failed\n\nScenario Round: real Kubernetes interview scenarios, broken and fixed live.\n#kubernetes #k8s #devops",
+  "yt_tags": [
+    "kubernetes evicted pods",
+    "pod evicted",
+    "ephemeral storage",
+    "kubernetes eviction",
+    "kubelet eviction",
+    "kubernetes interview questions",
+    "k8s troubleshooting",
+    "devops interview",
+    "sre"
+  ],
+  "first_comment": "Have you ever had evicted pods pile up in prod? What caused it? 👇 I reply to every comment.\n\nA new Kubernetes scenario every few days. Follow so you don't miss it 🔔"
+}

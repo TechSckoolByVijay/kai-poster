@@ -1,0 +1,17 @@
+{
+  "episode": "GI2-what-is-rag",
+  "ig_caption": "What is RAG? Here's the answer interviewers actually want 🤖\n\nDon't stop at the acronym (retrieve, augment, generate). Say what it does:\n→ find the most relevant pieces of your company's documents\n→ put them in the prompt\n→ make the model answer ONLY from them\n\nReal run on my notes: it retrieves 2 documents, answers \"30 days\" and shows the source.\n\nThen add what a DevOps engineer checks:\n✅ did it retrieve the right chunks?\n✅ are they fresh?\n✅ does the answer cite them?\n\nThat's how you show you've run it, not just read about it.\n\nHow would you explain RAG in one line? 👇\n\n#rag #genai #devops #llmops #techinterview",
+  "yt_title": "What is RAG? The interview answer that works | GenAI Interview #2",
+  "yt_description": "What is RAG (retrieval-augmented generation)? The interview answer: find the most relevant pieces of your documents, put them in the prompt, make the model answer only from them. Real run on a local notes vault: 2 documents retrieved, answer with source. Then the DevOps checks: right chunks, fresh documents, citations.\n\nGenAI Interview: real GenAI questions for DevOps engineers.\n#rag #genai #llmops",
+  "yt_tags": [
+    "what is rag",
+    "retrieval augmented generation",
+    "rag explained",
+    "genai interview questions",
+    "rag interview",
+    "llmops",
+    "devops genai",
+    "ai engineer interview"
+  ],
+  "first_comment": "Explain RAG in ONE line below 👇 I'll reply with how an interviewer hears it.\n\nA GenAI interview question every few days. Follow so you don't miss the next one 🔔"
+}

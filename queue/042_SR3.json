@@ -1,0 +1,16 @@
+{
+  "episode": "SR3-terraform-remove-one",
+  "ig_caption": "Terraform just created 3 resources. Remove ONLY one. A question I once fumbled in a real interview 😅\n\nMost people say \"terraform state rm\". Real run:\n→ the state forgets it\n→ the container is STILL RUNNING\n→ now nobody manages it\n\nThe right answer: delete it from the code and apply.\n\"Plan: 0 to add, 0 to change, 1 to destroy.\" The other two stay.\n\nEmergency? terraform destroy -target=... does it in one shot, but delete it from the code right after, or the next apply brings it back.\n\nstate rm = forget. Delete from code = destroy.\n\n#terraform #devops #iac #techinterview #cloud",
+  "yt_title": "Terraform: remove one resource (not state rm) | Scenario Round #3",
+  "yt_description": "Real run with the Docker provider: 3 containers managed by Terraform. terraform state rm only removes it from state: the container keeps running, unmanaged. To destroy one resource: delete it from the code and apply (Plan: 1 to destroy). In an emergency, terraform destroy -target, then remove it from the code.\n\nScenario Round: real DevOps interview scenarios, broken and fixed live.\n#terraform #devops #iac",
+  "yt_tags": [
+    "terraform state rm",
+    "terraform destroy target",
+    "remove one resource terraform",
+    "terraform interview questions",
+    "terraform state",
+    "infrastructure as code",
+    "devops interview"
+  ],
+  "first_comment": "Ever had a resource \"disappear\" from state but keep running (and billing)? 👇 I reply to every comment.\n\nA new Kubernetes / DevOps scenario every few days. Follow so you don't miss it 🔔"
+}

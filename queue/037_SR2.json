@@ -1,0 +1,17 @@
+{
+  "episode": "SR2-node-affinity-pending",
+  "ig_caption": "Pod stuck in Pending. Forever. Real interview question: nodeSelector or node affinity, and why is it stuck? 🤔\n\nReal run on a local kind cluster. kubectl describe:\n\"0/1 nodes are available: 1 node(s) didn't match Pod's node affinity/selector.\"\n\nThe pod wants disktype=ssd. No node has that label.\n\nnodeSelector = hard, exact match. No match, never scheduled.\n✅ Label the node → Running in seconds\n✅ Or use node affinity with \"preferred\": SSD if possible, anywhere if not\n\nThat's the difference interviewers want to hear.\n\nSend this to someone with a Kubernetes interview coming up.\n\n#kubernetes #k8s #devops #sre #techinterview",
+  "yt_title": "Pod stuck Pending: nodeSelector vs affinity | Scenario Round #2",
+  "yt_description": "Real run on a local kind cluster: a pod with nodeSelector disktype: ssd stays Pending (\"0/1 nodes are available: 1 node(s) didn't match Pod's node affinity/selector\"). nodeSelector is a hard exact match. Fix: kubectl label node NODE disktype=ssd, or use node affinity (requiredDuringScheduling or preferredDuringScheduling) for flexible placement.\n\nScenario Round: real Kubernetes interview scenarios, broken and fixed live.\n#kubernetes #k8s #devops",
+  "yt_tags": [
+    "pod pending",
+    "nodeselector",
+    "node affinity",
+    "nodeselector vs node affinity",
+    "kubernetes scheduling",
+    "kubernetes interview questions",
+    "k8s troubleshooting",
+    "devops interview"
+  ],
+  "first_comment": "Do you use node affinity in production, or just nodeSelector? 👇 I reply to every comment.\n\nA new Kubernetes / DevOps scenario every few days. Follow so you don't miss it 🔔"
+}

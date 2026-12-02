@@ -1,0 +1,17 @@
+{
+  "episode": "GI3-rag-outdated-answer",
+  "ig_caption": "Your RAG bot gives an outdated answer. How do you debug it? 🤖\n\nDon't blame the model first. Check what it retrieved.\n\nIn my demo the TOP result was the 2024 refund policy: 14 days, outdated. This time the model got lucky and used the newer one. Don't build on luck.\n\nFix the documents, not the prompt:\n✅ owner + last_reviewed date on every document\n✅ a rule: if sources disagree, trust the newest and say which one you used\n✅ a stale check that flags documents not reviewed in a year\n\nNow it cites the 2026 policy, with the date.\n\nRetrieval first. Model second.\n\n#rag #genai #llmops #devops #techinterview",
+  "yt_title": "RAG gives outdated answers? How to debug it | GenAI Interview #3",
+  "yt_description": "GenAI interview question: your RAG chatbot gives an outdated answer. Debug retrieval first: in a real local demo the top-ranked chunk was a 2024 policy (14 days) while the current one says 30 days. Fix the documents: owner + last_reviewed metadata, a rule to prefer the newest source and cite it, and a stale-document check.\n\nGenAI Interview: real GenAI questions for DevOps engineers.\n#rag #llmops #genai",
+  "yt_tags": [
+    "rag outdated answer",
+    "rag debugging",
+    "rag retrieval",
+    "stale documents",
+    "rag evaluation",
+    "genai interview questions",
+    "llmops",
+    "devops genai"
+  ],
+  "first_comment": "How do you keep your RAG documents fresh at work? 👇 I reply to every comment.\n\nA GenAI interview question every few days. Follow so you don't miss the next one 🔔"
+}

@@ -1,0 +1,17 @@
+{
+  "episode": "DR2-payment-retry",
+  "ig_caption": "Your payment says \"retry\". Did you just pay twice? 💳\n\nNot if it's designed right.\n\nEvery payment request carries an idempotency key: a unique ID for that one payment.\n→ the network times out\n→ the app retries with the SAME key\n→ the server sees the key and returns the first result instead of charging again\n\nTimeouts are normal. Double charges are a design bug.\n\nSave this for your next system design round 👇\n\n#systemdesign #idempotency #backend #devops #techinterview",
+  "yt_title": "Payment retry without double charge | System Design Round #2",
+  "yt_description": "System design interview question: how do payment retries avoid double charges? Idempotency keys: every payment request carries a unique key; a retry with the same key returns the first result instead of charging again. Timeouts are normal; double charges are a design bug.\n\nSystem Design Round: real design-round questions, answered in under a minute.\n#systemdesign #idempotency",
+  "yt_tags": [
+    "idempotency key",
+    "idempotency",
+    "payment retry",
+    "double charge",
+    "system design interview",
+    "api design",
+    "distributed systems",
+    "backend interview"
+  ],
+  "first_comment": "Where else do you need idempotency besides payments? 👇 I reply to every comment.\n\nA new design round every few days. Follow so you don't miss it 🔔"
+}

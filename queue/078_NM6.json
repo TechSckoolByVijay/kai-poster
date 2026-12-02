@@ -1,0 +1,14 @@
+{
+  "episode": "NM6-temperature",
+  "ig_caption": "Every AI model has a creativity dial.\n\nIt's called temperature.\n\nLow temperature: the model picks the most likely words. Predictable and consistent.\n\nHigh temperature: it takes more chances. More creative, and more random.\n\nUse low for code, data extraction, anything a program will read.\n\nUse higher for brainstorming and first drafts.\n\nSame prompt, very different answers? Check the dial before blaming the model.\n\nSave this, and send it to someone who needs it.\n\n#ai #genai #learnai #aiforbeginners #techcareers",
+  "yt_title": "AI temperature explained: the creativity dial | No-Math AI #6",
+  "yt_description": "Every AI model has a creativity dial. It's called temperature. Low temperature: the model picks the most likely words. Predictable and consistent. High temperature: it takes more chances. More creative, and more random. Use low for code, data extraction, anything a program will read. Use higher for brainstorming and first drafts. Same prompt, very different answers? Check the dial before blaming the model.\n\nAI Without the Math: one AI idea explained simply, for people new to AI. No equations.\n#ai #genai #learnai",
+  "yt_tags": [
+    "llm temperature",
+    "ai temperature explained",
+    "chatgpt settings",
+    "prompt tips",
+    "ai for beginners"
+  ],
+  "first_comment": "Did you know about the temperature setting? 👇 I reply to every comment.\n\nOne AI idea a day, no math. Follow so tomorrow's finds you 🔔"
+}

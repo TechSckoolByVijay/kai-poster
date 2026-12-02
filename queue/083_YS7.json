@@ -1,0 +1,14 @@
+{
+  "episode": "YS7-postmortems-for-ai",
+  "ig_caption": "Blameless postmortems work for AI failures too.\n\nWhen an AI feature gives a bad answer in production, don't just tweak the prompt and move on.\n\nDo what you do for an outage. Pull the trace. What did it see?\n\nWhat did it retrieve?\n\nWhich step went wrong?\n\nThe root cause is usually bad input or missing context, not a dumb model.\n\nThen add that case to your evals, so it never comes back.\n\nSave this, and send it to someone who needs it.\n\n#devops #ai #genai #sre #careerswitch",
+  "yt_title": "Blameless postmortems for AI failures | Skills to AI #7",
+  "yt_description": "Blameless postmortems work for AI failures too. When an AI feature gives a bad answer in production, don't just tweak the prompt and move on. Do what you do for an outage. Pull the trace. What did it see? What did it retrieve? Which step went wrong? The root cause is usually bad input or missing context, not a dumb model. Then add that case to your evals, so it never comes back.\n\nYour Skills Already Count: the DevOps / ops skill you already have, mapped to its AI equivalent.\n#devops #ai #genai",
+  "yt_tags": [
+    "ai postmortem",
+    "ai failure analysis",
+    "llmops",
+    "devops to ai",
+    "sre ai"
+  ],
+  "first_comment": "Has an AI feature failed in prod at your work? 👇 I reply to every comment.\n\nYour DevOps skills, mapped to AI, every few days. Follow so you don't miss the next one 🔔"
+}

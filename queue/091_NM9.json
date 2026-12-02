@@ -1,0 +1,13 @@
+{
+  "episode": "NM9-fine-tuning-vs-rag",
+  "ig_caption": "Fine-tuning or RAG? Most beginners pick the wrong one first.\n\nRAG gives the model your documents at question time. Like handing notes to an expert.\n\nFine-tuning changes the model itself. Like sending the expert back to school.\n\nFacts that change, like prices or policies? Use RAG. Update a document, done.\n\nA fixed style or format the model keeps getting wrong? That's where fine-tuning can help.\n\nStart with a good prompt, then RAG. Fine-tune last, with proof you need it.\n\nSave this, and send it to someone who needs it.\n\n#ai #genai #learnai #aiforbeginners #techcareers",
+  "yt_title": "Fine-tuning vs RAG: which one first? | No-Math AI #9",
+  "yt_description": "Fine-tuning or RAG? Most beginners pick the wrong one first. RAG gives the model your documents at question time. Like handing notes to an expert. Fine-tuning changes the model itself. Like sending the expert back to school. Facts that change, like prices or policies? Use RAG. Update a document, done. A fixed style or format the model keeps getting wrong? That's where fine-tuning can help. Start with a good prompt, then RAG. Fine-tune last, with proof you need it.\n\nAI Without the Math: one AI idea explained simply, for people new to AI. No equations.\n#ai #genai #learnai",
+  "yt_tags": [
+    "fine tuning vs rag",
+    "rag or fine tuning",
+    "llm fine tuning",
+    "ai for beginners"
+  ],
+  "first_comment": "Has your team tried fine-tuning? 👇 I reply to every comment.\n\nOne AI idea a day, no math. Follow so tomorrow's finds you 🔔"
+}

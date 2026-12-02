@@ -1,0 +1,14 @@
+{
+  "episode": "YS12-debug-agents-like-oncall",
+  "ig_caption": "Debugging an AI agent? Do what you do on call: check the inputs first.\n\nOn call, you don't blame the server before reading the request. Same here.\n\nLook at exactly what the model received: the prompt, the retrieved text, the tool outputs.\n\nMost bad answers come from bad or missing input, not from the model.\n\nYour debugging instincts transfer completely.\n\nSave this, and send it to someone who needs it.\n\n#devops #ai #genai #sre #careerswitch",
+  "yt_title": "Debug AI agents like an on-call engineer | Skills to AI #12",
+  "yt_description": "Debugging an AI agent? Do what you do on call: check the inputs first. On call, you don't blame the server before reading the request. Same here. Look at exactly what the model received: the prompt, the retrieved text, the tool outputs. Most bad answers come from bad or missing input, not from the model. Your debugging instincts transfer completely.\n\nYour Skills Already Count: the DevOps / ops skill you already have, mapped to its AI equivalent.\n#devops #ai #genai",
+  "yt_tags": [
+    "debug ai agents",
+    "llm debugging",
+    "devops to ai",
+    "sre ai",
+    "agent troubleshooting"
+  ],
+  "first_comment": "What's your first step when debugging? 👇 I reply to every comment.\n\nYour DevOps skills, mapped to AI, every few days. Follow so you don't miss the next one 🔔"
+}

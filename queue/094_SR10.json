@@ -1,0 +1,16 @@
+{
+  "episode": "SR10-dns-namespaces",
+  "ig_caption": "A pod can't reach a service in another namespace. ⚙️\n\nReal run on a local Kubernetes (kind) cluster.\n\nA real interview question. The service is called api, in the backend namespace. From the default namespace, call api. Bad address. A short name only searches your own namespace. Add the namespace: api dot backend. Hello from backend. The search list in resolv dot conf explains it. Your own namespace first, then the rest of the cluster. Across namespaces, use service dot namespace.\n\nSend this to someone with a Kubernetes interview coming up.\n\n#kubernetes #k8s #devops #sre #techinterview",
+  "yt_title": "Kubernetes DNS across namespaces explained | Scenario Round #10",
+  "yt_description": "Real run on a local kind cluster. A pod can't reach a service in another namespace. A real interview question. The service is called api, in the backend namespace. From the default namespace, call api. Bad address. A short name only searches your own namespace. Add the namespace: api dot backend. Hello from backend. The search list in resolv dot conf explains it. Your own namespace first, then the rest of the cluster. Across namespaces, use service dot namespace.\n\nScenario Round: real Kubernetes interview scenarios, broken and fixed live.\n#kubernetes #k8s #devops",
+  "yt_tags": [
+    "kubernetes dns",
+    "service namespace",
+    "bad address",
+    "coredns",
+    "kubernetes interview questions",
+    "k8s networking",
+    "devops interview"
+  ],
+  "first_comment": "Ever spent an hour on a namespace DNS issue? 👇 I reply to every comment.\n\nA new Kubernetes scenario every few days. Follow so you don't miss it 🔔"
+}

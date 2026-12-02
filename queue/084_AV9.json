@@ -1,0 +1,13 @@
+{
+  "episode": "AV9-api-keys-in-prompts",
+  "ig_caption": "Avoid this: putting API keys in your prompts.\n\nPasting a key into a chat, a prompt, or a notebook to get it working fast.\n\nThat key can end up in chat history, logs, shared links, or the code AI writes back to you.\n\nOne leaked key can be a very expensive bill by morning.\n\nDo this instead. Keep keys in a secret manager or environment variables. Reference them by name, never paste the value.\n\nLeaked a key? Rotate it immediately. Deleting the message isn't enough.\n\nSave this, and send it to someone who needs it.\n\n#ai #genai #techcareers #devops #aitips",
+  "yt_title": "Never put API keys in AI prompts | Avoid This #9",
+  "yt_description": "Avoid this: putting API keys in your prompts. Pasting a key into a chat, a prompt, or a notebook to get it working fast. That key can end up in chat history, logs, shared links, or the code AI writes back to you. One leaked key can be a very expensive bill by morning. Do this instead. Keep keys in a secret manager or environment variables. Reference them by name, never paste the value. Leaked a key? Rotate it immediately. Deleting the message isn't enough.\n\nAvoid This: what is absolutely avoidable in the AI era, one thing at a time.\n#ai #genai #techcareers",
+  "yt_tags": [
+    "api key security",
+    "ai security",
+    "secret management",
+    "chatgpt api key leak"
+  ],
+  "first_comment": "Where do you keep your API keys? 👇 I reply to every comment.\n\nOne thing to avoid in the AI era, every few days. Follow so you don't miss the next one 🔔"
+}

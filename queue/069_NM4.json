@@ -1,0 +1,14 @@
+{
+  "episode": "NM4-rag-no-math",
+  "ig_caption": "RAG explained without any math.\n\nImagine an exam. A normal model answers from memory.\n\nRAG turns it into an open-book exam.\n\nFirst, find the right pages in your documents. That's the retrieval part.\n\nThen hand those pages to the model, along with the question.\n\nNow it answers from your pages, not from memory.\n\nThat's how a company chatbot knows your leave policy, without retraining anything.\n\nAnd if an answer is wrong, check which pages it found first.\n\nSave this, and send it to someone who needs it.\n\n#ai #genai #learnai #aiforbeginners #techcareers",
+  "yt_title": "What is RAG? Explained without math | No-Math AI #4",
+  "yt_description": "RAG explained without any math. Imagine an exam. A normal model answers from memory. RAG turns it into an open-book exam. First, find the right pages in your documents. That's the retrieval part. Then hand those pages to the model, along with the question. Now it answers from your pages, not from memory. That's how a company chatbot knows your leave policy, without retraining anything. And if an answer is wrong, check which pages it found first.\n\nAI Without the Math: one AI idea explained simply, for people new to AI. No equations.\n#ai #genai #learnai",
+  "yt_tags": [
+    "what is rag",
+    "rag explained simply",
+    "retrieval augmented generation",
+    "ai chatbot documents",
+    "ai for beginners"
+  ],
+  "first_comment": "Where would RAG help at your work? 👇 I reply to every comment.\n\nOne AI idea a day, no math. Follow so tomorrow's finds you 🔔"
+}

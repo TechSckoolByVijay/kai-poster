@@ -1,0 +1,14 @@
+{
+  "episode": "NM2-why-ai-makes-things-up",
+  "ig_caption": "Why does AI confidently make things up?\n\nBecause it was never looking things up.\n\nA language model predicts the most likely next words, based on patterns it learned.\n\nMost of the time, likely and true are the same.\n\nWhen it doesn't know, it still produces something likely. Fluent, confident, and wrong.\n\nThat's a hallucination.\n\nTwo habits fix most of it. Give it the source, so it answers from your documents.\n\nAnd tell it to say I don't know when the source doesn't cover it.\n\nConfident is not the same as correct.\n\nSave this, and send it to someone who needs it.\n\n#ai #genai #learnai #aiforbeginners #techcareers",
+  "yt_title": "Why AI makes things up (hallucination explained) | No-Math AI #2",
+  "yt_description": "Why does AI confidently make things up? Because it was never looking things up. A language model predicts the most likely next words, based on patterns it learned. Most of the time, likely and true are the same. When it doesn't know, it still produces something likely. Fluent, confident, and wrong. That's a hallucination. Two habits fix most of it. Give it the source, so it answers from your documents. And tell it to say I don't know when the source doesn't cover it. Confident is not the same as correct.\n\nAI Without the Math: one AI idea explained simply, for people new to AI. No equations.\n#ai #genai #learnai",
+  "yt_tags": [
+    "ai hallucination",
+    "why ai makes things up",
+    "llm hallucination explained",
+    "ai for beginners",
+    "chatgpt wrong answers"
+  ],
+  "first_comment": "What's the most confident wrong answer AI gave you? 👇 I reply to every comment.\n\nOne AI idea a day, no math. Follow so tomorrow's finds you 🔔"
+}

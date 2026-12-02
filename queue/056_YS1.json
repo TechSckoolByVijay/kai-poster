@@ -1,0 +1,14 @@
+{
+  "episode": "YS1-monitoring-to-tracing",
+  "ig_caption": "You already know AI observability. You call it monitoring.\n\nIn DevOps you trace a request across services. Which hop was slow, which one failed.\n\nAn AI app is the same idea. Each request becomes a trace.\n\nInside it: the prompt, the model call, each tool call, with time and tokens.\n\nLatency is still latency. Errors are still errors. You add one new number: tokens, because tokens are money.\n\nTools like Langfuse do this. The mental model is the one you already have.\n\nSave this, and send it to someone who needs it.\n\n#devops #ai #genai #sre #careerswitch",
+  "yt_title": "DevOps monitoring skills = AI observability | Skills to AI #1",
+  "yt_description": "You already know AI observability. You call it monitoring. In DevOps you trace a request across services. Which hop was slow, which one failed. An AI app is the same idea. Each request becomes a trace. Inside it: the prompt, the model call, each tool call, with time and tokens. Latency is still latency. Errors are still errors. You add one new number: tokens, because tokens are money. Tools like Langfuse do this. The mental model is the one you already have.\n\nYour Skills Already Count: the DevOps / ops skill you already have, mapped to its AI equivalent.\n#devops #ai #genai",
+  "yt_tags": [
+    "ai observability",
+    "llm monitoring",
+    "devops to ai",
+    "langfuse",
+    "llm tracing"
+  ],
+  "first_comment": "What do you use for monitoring today? 👇 I reply to every comment.\n\nYour DevOps skills, mapped to AI, every few days. Follow so you don't miss the next one 🔔"
+}

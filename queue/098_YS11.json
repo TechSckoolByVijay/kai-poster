@@ -1,0 +1,14 @@
+{
+  "episode": "YS11-capacity-planning-ai",
+  "ig_caption": "Capacity planning for AI is measured in tokens, not just requests.\n\nTwo requests can cost very different amounts. A one-line question versus a forty-page document.\n\nSo measure tokens per request, tokens per second, and peak hours, like you'd measure CPU.\n\nProvider limits are in tokens per minute too. Know yours before launch day.\n\nSame planning skill. Different unit.\n\nSave this, and send it to someone who needs it.\n\n#devops #ai #genai #sre #careerswitch",
+  "yt_title": "Capacity planning for AI: think in tokens | Skills to AI #11",
+  "yt_description": "Capacity planning for AI is measured in tokens, not just requests. Two requests can cost very different amounts. A one-line question versus a forty-page document. So measure tokens per request, tokens per second, and peak hours, like you'd measure CPU. Provider limits are in tokens per minute too. Know yours before launch day. Same planning skill. Different unit.\n\nYour Skills Already Count: the DevOps / ops skill you already have, mapped to its AI equivalent.\n#devops #ai #genai",
+  "yt_tags": [
+    "ai capacity planning",
+    "tokens per minute",
+    "llm scaling",
+    "devops to ai",
+    "llmops"
+  ],
+  "first_comment": "Do you know your provider's token limits? 👇 I reply to every comment.\n\nYour DevOps skills, mapped to AI, every few days. Follow so you don't miss the next one 🔔"
+}

@@ -1,0 +1,13 @@
+{
+  "episode": "NM12-ai-counting",
+  "ig_caption": "Why can AI write an essay, but still slip when counting letters in a word?\n\nRemember, it reads tokens, not letters. A word may be one or two chunks to the model.\n\nIt never really sees the individual letters, so exact counting is surprisingly hard.\n\nSame for exact math in long numbers. It predicts text, it doesn't calculate.\n\nGood tools fix this by handing counting and math to code, a calculator the model can call.\n\nUse AI for language. Use code for counting.\n\nSave this, and send it to someone who needs it.\n\n#ai #genai #learnai #aiforbeginners #techcareers",
+  "yt_title": "Why AI is bad at counting letters | No-Math AI #12",
+  "yt_description": "Why can AI write an essay, but still slip when counting letters in a word? Remember, it reads tokens, not letters. A word may be one or two chunks to the model. It never really sees the individual letters, so exact counting is surprisingly hard. Same for exact math in long numbers. It predicts text, it doesn't calculate. Good tools fix this by handing counting and math to code, a calculator the model can call. Use AI for language. Use code for counting.\n\nAI Without the Math: one AI idea explained simply, for people new to AI. No equations.\n#ai #genai #learnai",
+  "yt_tags": [
+    "why ai cant count",
+    "ai tokens letters",
+    "llm limitations",
+    "ai for beginners"
+  ],
+  "first_comment": "Caught AI miscounting? 👇 I reply to every comment.\n\nOne AI idea a day, no math. Follow so tomorrow's finds you 🔔"
+}

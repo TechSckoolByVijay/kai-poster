@@ -1,0 +1,13 @@
+{
+  "episode": "YS8-model-as-config",
+  "ig_caption": "Switching AI models should be a config change, not a code change.\n\nYou already keep database URLs and feature flags in config. Treat the model the same way.\n\nYour code calls one small interface. The model name comes from the environment.\n\nThen trying a cheaper or newer model is a one-line change, and rolling back is just as fast.\n\nSame twelve-factor habit you already have.\n\nSave this, and send it to someone who needs it.\n\n#devops #ai #genai #sre #careerswitch",
+  "yt_title": "Switch AI models with config, not code | Skills to AI #8",
+  "yt_description": "Switching AI models should be a config change, not a code change. You already keep database URLs and feature flags in config. Treat the model the same way. Your code calls one small interface. The model name comes from the environment. Then trying a cheaper or newer model is a one-line change, and rolling back is just as fast. Same twelve-factor habit you already have.\n\nYour Skills Already Count: the DevOps / ops skill you already have, mapped to its AI equivalent.\n#devops #ai #genai",
+  "yt_tags": [
+    "model agnostic ai",
+    "llm config",
+    "twelve factor ai",
+    "devops to ai"
+  ],
+  "first_comment": "Which models does your team switch between? 👇 I reply to every comment.\n\nYour DevOps skills, mapped to AI, every few days. Follow so you don't miss the next one 🔔"
+}

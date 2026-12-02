@@ -1,0 +1,14 @@
+{
+  "episode": "NM8-what-is-an-embedding",
+  "ig_caption": "How does AI know cat and kitten mean almost the same thing?\n\nIt turns meaning into numbers. That list of numbers is called an embedding.\n\nThink of it as a position on a huge map of meaning.\n\nCat and kitten sit close together. Cat and invoice sit far apart.\n\nThat's how search finds the right document even when you used different words.\n\nIt's the engine behind RAG and semantic search.\n\nSave this, and send it to someone who needs it.\n\n#ai #genai #learnai #aiforbeginners #techcareers",
+  "yt_title": "What is an embedding? AI meaning explained | No-Math AI #8",
+  "yt_description": "How does AI know cat and kitten mean almost the same thing? It turns meaning into numbers. That list of numbers is called an embedding. Think of it as a position on a huge map of meaning. Cat and kitten sit close together. Cat and invoice sit far apart. That's how search finds the right document even when you used different words. It's the engine behind RAG and semantic search.\n\nAI Without the Math: one AI idea explained simply, for people new to AI. No equations.\n#ai #genai #learnai",
+  "yt_tags": [
+    "what is an embedding",
+    "embeddings explained",
+    "semantic search",
+    "vector search",
+    "ai for beginners"
+  ],
+  "first_comment": "Had you heard of embeddings before? 👇 I reply to every comment.\n\nOne AI idea a day, no math. Follow so tomorrow's finds you 🔔"
+}

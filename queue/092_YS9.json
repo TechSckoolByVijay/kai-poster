@@ -1,0 +1,14 @@
+{
+  "episode": "YS9-caching-for-ai",
+  "ig_caption": "The cheapest AI call is the one you never make.\n\nYou already cache database results. Do the same for model answers that don't change.\n\nFAQ answers, product descriptions, a summary of yesterday's report. Same input, same output, cache it.\n\nSet an expiry, like any cache, so answers don't go stale.\n\nFewer calls means a smaller bill and faster responses.\n\nSave this, and send it to someone who needs it.\n\n#devops #ai #genai #sre #careerswitch",
+  "yt_title": "Caching AI answers: the cheapest LLM call | Skills to AI #9",
+  "yt_description": "The cheapest AI call is the one you never make. You already cache database results. Do the same for model answers that don't change. FAQ answers, product descriptions, a summary of yesterday's report. Same input, same output, cache it. Set an expiry, like any cache, so answers don't go stale. Fewer calls means a smaller bill and faster responses.\n\nYour Skills Already Count: the DevOps / ops skill you already have, mapped to its AI equivalent.\n#devops #ai #genai",
+  "yt_tags": [
+    "llm caching",
+    "ai cost reduction",
+    "semantic cache",
+    "devops to ai",
+    "llmops"
+  ],
+  "first_comment": "What would you cache first? 👇 I reply to every comment.\n\nYour DevOps skills, mapped to AI, every few days. Follow so you don't miss the next one 🔔"
+}

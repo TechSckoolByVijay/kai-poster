@@ -1,0 +1,14 @@
+{
+  "episode": "YS2-unit-tests-to-evals",
+  "ig_caption": "Your unit tests have an AI version. They're called evals.\n\nA unit test checks a fixed input against a fixed expected output.\n\nA model's answer isn't fixed. Same question, slightly different words every time.\n\nSo an eval is a set of real questions, plus what a good answer must contain.\n\nRun it on every prompt change and every model upgrade, like a test suite in CI.\n\nScore drops? You don't ship. Same discipline, new kind of test.\n\nSave this, and send it to someone who needs it.\n\n#devops #ai #genai #sre #careerswitch",
+  "yt_title": "Unit tests for AI: what are evals? | Skills to AI #2",
+  "yt_description": "Your unit tests have an AI version. They're called evals. A unit test checks a fixed input against a fixed expected output. A model's answer isn't fixed. Same question, slightly different words every time. So an eval is a set of real questions, plus what a good answer must contain. Run it on every prompt change and every model upgrade, like a test suite in CI. Score drops? You don't ship. Same discipline, new kind of test.\n\nYour Skills Already Count: the DevOps / ops skill you already have, mapped to its AI equivalent.\n#devops #ai #genai",
+  "yt_tags": [
+    "llm evals",
+    "ai evaluation",
+    "unit tests for ai",
+    "devops to ai",
+    "llmops"
+  ],
+  "first_comment": "Do you test your prompts today? 👇 I reply to every comment.\n\nYour DevOps skills, mapped to AI, every few days. Follow so you don't miss the next one 🔔"
+}

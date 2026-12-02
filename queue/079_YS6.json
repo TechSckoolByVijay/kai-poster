@@ -1,0 +1,14 @@
+{
+  "episode": "YS6-canary-for-models",
+  "ig_caption": "Canary deployments work for AI models too.\n\nYou'd never push a new version to every user at once.\n\nDo the same for a new model or a new prompt. Send five percent of traffic to it first.\n\nCompare quality scores, latency and cost against the old one.\n\nThen expand it, or roll back with one config change.\n\nModels change behavior between versions. Treat every upgrade like a deploy.\n\nSave this, and send it to someone who needs it.\n\n#devops #ai #genai #sre #careerswitch",
+  "yt_title": "Canary deployments for AI models | Skills to AI #6",
+  "yt_description": "Canary deployments work for AI models too. You'd never push a new version to every user at once. Do the same for a new model or a new prompt. Send five percent of traffic to it first. Compare quality scores, latency and cost against the old one. Then expand it, or roll back with one config change. Models change behavior between versions. Treat every upgrade like a deploy.\n\nYour Skills Already Count: the DevOps / ops skill you already have, mapped to its AI equivalent.\n#devops #ai #genai",
+  "yt_tags": [
+    "canary deployment ai",
+    "model rollout",
+    "llmops",
+    "devops to ai",
+    "ai model upgrade"
+  ],
+  "first_comment": "How do you upgrade models today? 👇 I reply to every comment.\n\nYour DevOps skills, mapped to AI, every few days. Follow so you don't miss the next one 🔔"
+}

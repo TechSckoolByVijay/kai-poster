@@ -1,0 +1,16 @@
+{
+  "episode": "SR6-rollout-undo",
+  "ig_caption": "A deploy just went bad in production. ⚙️\n\nReal run on a local Kubernetes (kind) cluster.\n\nA real interview question: how do you roll back, fast? Three old pods are still running. The new one can't even pull its image. A typo in the tag. During a rolling update, Kubernetes keeps the old pods alive, so users are fine, for now. Check the history. Then one command: rollout undo. Back to the last good version, all pods running. Then fix the pipeline, so a bad tag never reaches production again.\n\nSend this to someone with a Kubernetes interview coming up.\n\n#kubernetes #k8s #devops #sre #techinterview",
+  "yt_title": "Kubernetes bad deploy? How to roll back fast | Scenario Round #6",
+  "yt_description": "Real run on a local kind cluster. A deploy just went bad in production. A real interview question: how do you roll back, fast? Three old pods are still running. The new one can't even pull its image. A typo in the tag. During a rolling update, Kubernetes keeps the old pods alive, so users are fine, for now. Check the history. Then one command: rollout undo. Back to the last good version, all pods running. Then fix the pipeline, so a bad tag never reaches production again.\n\nScenario Round: real Kubernetes interview scenarios, broken and fixed live.\n#kubernetes #k8s #devops",
+  "yt_tags": [
+    "rollout undo",
+    "kubernetes rollback",
+    "errimagepull",
+    "rolling update",
+    "kubernetes interview questions",
+    "k8s troubleshooting",
+    "devops interview"
+  ],
+  "first_comment": "How fast can your team roll back today? 👇 I reply to every comment.\n\nA new Kubernetes scenario every few days. Follow so you don't miss it 🔔"
+}

@@ -1,0 +1,15 @@
+{
+  "episode": "SR9-resource-quota",
+  "ig_caption": "Three replicas requested. ⚙️\n\nReal run on a local Kubernetes (kind) cluster.\n\nOnly two running. A real interview question: where's the third? Describe the replica set. Exceeded quota. The namespace has a memory quota of three hundred megabytes. Each pod requests one hundred twenty eight. Two fit. The third doesn't. The error hides in the events, not in the pod list. Lower the requests to what the app really needs, or raise the quota. Three of three.\n\nSend this to someone with a Kubernetes interview coming up.\n\n#kubernetes #k8s #devops #sre #techinterview",
+  "yt_title": "Kubernetes 2/3 pods running? Resource quota | Scenario Round #9",
+  "yt_description": "Real run on a local kind cluster. Three replicas requested. Only two running. A real interview question: where's the third? Describe the replica set. Exceeded quota. The namespace has a memory quota of three hundred megabytes. Each pod requests one hundred twenty eight. Two fit. The third doesn't. The error hides in the events, not in the pod list. Lower the requests to what the app really needs, or raise the quota. Three of three.\n\nScenario Round: real Kubernetes interview scenarios, broken and fixed live.\n#kubernetes #k8s #devops",
+  "yt_tags": [
+    "resource quota",
+    "exceeded quota",
+    "kubernetes quota",
+    "kubernetes interview questions",
+    "k8s troubleshooting",
+    "devops interview"
+  ],
+  "first_comment": "Do your namespaces have quotas? 👇 I reply to every comment.\n\nA new Kubernetes scenario every few days. Follow so you don't miss it 🔔"
+}

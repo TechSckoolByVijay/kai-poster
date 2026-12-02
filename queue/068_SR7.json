@@ -1,0 +1,15 @@
+{
+  "episode": "SR7-readiness-wrong-port",
+  "ig_caption": "The pod is Running, but it gets zero traffic. ⚙️\n\nReal run on a local Kubernetes (kind) cluster.\n\nA real interview question: why? Look at READY. Zero of one. And the service has no endpoints. Describe the pod. The readiness probe is failing. The app listens on port eight thousand eighty, but the probe checks eight thousand eighty one. Readiness decides who gets traffic. Fail it, and the pod is quietly removed from the service. Fix the probe port. One of one ready, and the endpoint is back. Running doesn't mean ready.\n\nSend this to someone with a Kubernetes interview coming up.\n\n#kubernetes #k8s #devops #sre #techinterview",
+  "yt_title": "Pod Running but no traffic: readiness probe | Scenario Round #7",
+  "yt_description": "Real run on a local kind cluster. The pod is Running, but it gets zero traffic. A real interview question: why? Look at READY. Zero of one. And the service has no endpoints. Describe the pod. The readiness probe is failing. The app listens on port eight thousand eighty, but the probe checks eight thousand eighty one. Readiness decides who gets traffic. Fail it, and the pod is quietly removed from the service. Fix the probe port. One of one ready, and the endpoint is back. Running doesn't mean ready.\n\nScenario Round: real Kubernetes interview scenarios, broken and fixed live.\n#kubernetes #k8s #devops",
+  "yt_tags": [
+    "readiness probe",
+    "pod running not ready",
+    "kubernetes endpoints",
+    "kubernetes interview questions",
+    "k8s troubleshooting",
+    "devops interview"
+  ],
+  "first_comment": "Have you been bitten by a probe on the wrong port? 👇 I reply to every comment.\n\nA new Kubernetes scenario every few days. Follow so you don't miss it 🔔"
+}

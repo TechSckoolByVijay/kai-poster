@@ -1,0 +1,14 @@
+{
+  "episode": "YS10-scripts-to-tools",
+  "ig_caption": "If you can write a bash script, you can give an AI agent a tool.\n\nA tool is just a function with a clear name, clear inputs, and a description of when to use it.\n\nThe agent reads the description, decides to call it, and gets the output back.\n\nProtocols like MCP just standardize how tools are described and called.\n\nYour automation scripts are the start of an agent's toolbox.\n\nSave this, and send it to someone who needs it.\n\n#devops #ai #genai #sre #careerswitch",
+  "yt_title": "Bash scripts to AI agent tools | Skills to AI #10",
+  "yt_description": "If you can write a bash script, you can give an AI agent a tool. A tool is just a function with a clear name, clear inputs, and a description of when to use it. The agent reads the description, decides to call it, and gets the output back. Protocols like MCP just standardize how tools are described and called. Your automation scripts are the start of an agent's toolbox.\n\nYour Skills Already Count: the DevOps / ops skill you already have, mapped to its AI equivalent.\n#devops #ai #genai",
+  "yt_tags": [
+    "ai agent tools",
+    "mcp tools explained",
+    "devops to ai",
+    "bash to ai",
+    "agent toolbox"
+  ],
+  "first_comment": "Which script would you turn into a tool? 👇 I reply to every comment.\n\nYour DevOps skills, mapped to AI, every few days. Follow so you don't miss the next one 🔔"
+}

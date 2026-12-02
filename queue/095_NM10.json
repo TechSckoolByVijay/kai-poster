@@ -1,0 +1,13 @@
+{
+  "episode": "NM10-same-question-different-answers",
+  "ig_caption": "Ask AI the same question twice, and you can get two different answers. That's not a bug.\n\nAt every step the model has several likely next words, and it picks with a bit of randomness.\n\nSmall differences early change everything after.\n\nFor chat and ideas, that's helpful. For anything automated, you want it steady.\n\nNever assume the second answer will match the first. Test it more than once.\n\nSave this, and send it to someone who needs it.\n\n#ai #genai #learnai #aiforbeginners #techcareers",
+  "yt_title": "Why AI gives different answers to the same question | No-Math AI #10",
+  "yt_description": "Ask AI the same question twice, and you can get two different answers. That's not a bug. At every step the model has several likely next words, and it picks with a bit of randomness. Small differences early change everything after. For chat and ideas, that's helpful. For anything automated, you want it steady. Never assume the second answer will match the first. Test it more than once.\n\nAI Without the Math: one AI idea explained simply, for people new to AI. No equations.\n#ai #genai #learnai",
+  "yt_tags": [
+    "why ai gives different answers",
+    "llm randomness",
+    "ai consistency",
+    "ai for beginners"
+  ],
+  "first_comment": "Noticed AI changing its answer? 👇 I reply to every comment.\n\nOne AI idea a day, no math. Follow so tomorrow's finds you 🔔"
+}

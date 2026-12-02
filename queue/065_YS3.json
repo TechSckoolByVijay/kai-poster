@@ -1,0 +1,14 @@
+{
+  "episode": "YS3-iam-to-agent-permissions",
+  "ig_caption": "Least privilege matters even more for AI agents.\n\nYou'd never give a script admin rights it doesn't need.\n\nAn agent with tools is a script that decides for itself what to run.\n\nSo give it read-only tools by default.\n\nA separate identity per agent, so the logs show who did what.\n\nAnd a human approval for anything that deletes, restarts, or spends money.\n\nIt's IAM. You already know this.\n\nSave this, and send it to someone who needs it.\n\n#devops #ai #genai #sre #careerswitch",
+  "yt_title": "Least privilege for AI agents (IAM skills count) | Skills to AI #3",
+  "yt_description": "Least privilege matters even more for AI agents. You'd never give a script admin rights it doesn't need. An agent with tools is a script that decides for itself what to run. So give it read-only tools by default. A separate identity per agent, so the logs show who did what. And a human approval for anything that deletes, restarts, or spends money. It's IAM. You already know this.\n\nYour Skills Already Count: the DevOps / ops skill you already have, mapped to its AI equivalent.\n#devops #ai #genai",
+  "yt_tags": [
+    "ai agent security",
+    "least privilege ai",
+    "iam for ai agents",
+    "devops to ai",
+    "agent permissions"
+  ],
+  "first_comment": "Would you give an agent write access? 👇 I reply to every comment.\n\nYour DevOps skills, mapped to AI, every few days. Follow so you don't miss the next one 🔔"
+}

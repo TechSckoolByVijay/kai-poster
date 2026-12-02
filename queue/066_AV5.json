@@ -1,0 +1,13 @@
+{
+  "episode": "AV5-fine-tuning-first",
+  "ig_caption": "Avoid this: fine-tuning before you've tried anything else.\n\nFine-tuning sounds serious. It's also slow, costly, and hard to undo.\n\nAnd most problems people fine-tune for are really missing context or a vague prompt.\n\nDo this instead. First, write a better prompt.\n\nThen give it your documents with RAG.\n\nFine-tune last, and only with an eval that proves you need it.\n\nCheap fixes first. Expensive fixes with proof.\n\nSave this, and send it to someone who needs it.\n\n#ai #genai #techcareers #devops #aitips",
+  "yt_title": "Don't fine-tune first: try this instead | Avoid This #5",
+  "yt_description": "Avoid this: fine-tuning before you've tried anything else. Fine-tuning sounds serious. It's also slow, costly, and hard to undo. And most problems people fine-tune for are really missing context or a vague prompt. Do this instead. First, write a better prompt. Then give it your documents with RAG. Fine-tune last, and only with an eval that proves you need it. Cheap fixes first. Expensive fixes with proof.\n\nAvoid This: what is absolutely avoidable in the AI era, one thing at a time.\n#ai #genai #techcareers",
+  "yt_tags": [
+    "fine tuning mistakes",
+    "rag vs fine tuning",
+    "llm tips",
+    "ai for engineers"
+  ],
+  "first_comment": "Have you seen a team fine-tune too early? 👇 I reply to every comment.\n\nOne thing to avoid in the AI era, every few days. Follow so you don't miss the next one 🔔"
+}

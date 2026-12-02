@@ -1,0 +1,14 @@
+{
+  "episode": "YS4-rate-limits-to-token-budgets",
+  "ig_caption": "You know rate limits. AI apps need token budgets.\n\nOne user with a script can burn your monthly AI bill in a night.\n\nSo do what you'd do for any paid API. Limit requests per user.\n\nCap tokens per request and per day.\n\nCap the steps an agent can take, so a confused loop stops.\n\nAnd alert when spend crosses a line, like any cost alarm.\n\nSame instincts. The new unit is tokens.\n\nSave this, and send it to someone who needs it.\n\n#devops #ai #genai #sre #careerswitch",
+  "yt_title": "Rate limits for AI apps: token budgets | Skills to AI #4",
+  "yt_description": "You know rate limits. AI apps need token budgets. One user with a script can burn your monthly AI bill in a night. So do what you'd do for any paid API. Limit requests per user. Cap tokens per request and per day. Cap the steps an agent can take, so a confused loop stops. And alert when spend crosses a line, like any cost alarm. Same instincts. The new unit is tokens.\n\nYour Skills Already Count: the DevOps / ops skill you already have, mapped to its AI equivalent.\n#devops #ai #genai",
+  "yt_tags": [
+    "ai cost control",
+    "token budget",
+    "llm rate limiting",
+    "devops to ai",
+    "llmops"
+  ],
+  "first_comment": "Ever had a surprise AI bill? 👇 I reply to every comment.\n\nYour DevOps skills, mapped to AI, every few days. Follow so you don't miss the next one 🔔"
+}

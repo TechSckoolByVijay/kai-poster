@@ -1,0 +1,13 @@
+{
+  "episode": "AV3-shipping-unread-ai-code",
+  "ig_caption": "Absolutely avoid this: shipping AI code you didn't read.\n\nIt runs. It passes the demo. And nobody read it.\n\nAI writes code that looks right. It can also hard-code a secret, skip a timeout, or delete the wrong thing.\n\nWhen it breaks at 2 AM, your name is on the commit, not the AI's.\n\nDo this instead. Read every line.\n\nRun it, and test the edge cases.\n\nAnd ask what could go wrong in production.\n\nAI writes the draft. You own the code.\n\nSave this, and send it to someone who needs it.\n\n#ai #genai #techcareers #devops #aitips",
+  "yt_title": "Never ship AI code you didn't read | Avoid This #3",
+  "yt_description": "Absolutely avoid this: shipping AI code you didn't read. It runs. It passes the demo. And nobody read it. AI writes code that looks right. It can also hard-code a secret, skip a timeout, or delete the wrong thing. When it breaks at 2 AM, your name is on the commit, not the AI's. Do this instead. Read every line. Run it, and test the edge cases. And ask what could go wrong in production. AI writes the draft. You own the code.\n\nAvoid This: what is absolutely avoidable in the AI era, one thing at a time.\n#ai #genai #techcareers",
+  "yt_tags": [
+    "ai generated code",
+    "ai code review",
+    "vibe coding risks",
+    "ai for developers"
+  ],
+  "first_comment": "Have you shipped AI code without reading it? Be honest 👇 I reply to every comment.\n\nOne thing to avoid in the AI era, every few days. Follow so you don't miss the next one 🔔"
+}

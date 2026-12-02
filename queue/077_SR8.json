@@ -1,0 +1,15 @@
+{
+  "episode": "SR8-pvc-pending",
+  "ig_caption": "The storage claim is stuck in Pending, and the app can't start without it. ⚙️\n\nReal run on a local Kubernetes (kind) cluster.\n\nA real interview question. Describe the claim. Storage class fast SSD, not found. It asked for a class this cluster doesn't have. List the classes. Only standard exists. Point the claim at a class that exists. Bound. When storage is pending, check the storage class first.\n\nSend this to someone with a Kubernetes interview coming up.\n\n#kubernetes #k8s #devops #sre #techinterview",
+  "yt_title": "PVC stuck in Pending? Check the storage class | Scenario Round #8",
+  "yt_description": "Real run on a local kind cluster. The storage claim is stuck in Pending, and the app can't start without it. A real interview question. Describe the claim. Storage class fast SSD, not found. It asked for a class this cluster doesn't have. List the classes. Only standard exists. Point the claim at a class that exists. Bound. When storage is pending, check the storage class first.\n\nScenario Round: real Kubernetes interview scenarios, broken and fixed live.\n#kubernetes #k8s #devops",
+  "yt_tags": [
+    "pvc pending",
+    "persistent volume claim",
+    "storage class not found",
+    "kubernetes storage",
+    "kubernetes interview questions",
+    "k8s troubleshooting"
+  ],
+  "first_comment": "What's the strangest storage issue you've debugged? 👇 I reply to every comment.\n\nA new Kubernetes scenario every few days. Follow so you don't miss it 🔔"
+}

@@ -1,0 +1,15 @@
+{
+  "episode": "SR11-job-failed",
+  "ig_caption": "A database migration job failed. ⚙️\n\nReal run on a local Kubernetes (kind) cluster.\n\nA real interview question: where do you start? Three pods, all errors. The job gave up after its retry limit. Read the logs, not just the status. D B host is not set. A missing environment variable. Add it to the job spec, and run it again. Complete. Migrated twelve tables. The status tells you it failed. The logs tell you why.\n\nSend this to someone with a Kubernetes interview coming up.\n\n#kubernetes #k8s #devops #sre #techinterview",
+  "yt_title": "Kubernetes Job failed? Read the logs first | Scenario Round #11",
+  "yt_description": "Real run on a local kind cluster. A database migration job failed. A real interview question: where do you start? Three pods, all errors. The job gave up after its retry limit. Read the logs, not just the status. D B host is not set. A missing environment variable. Add it to the job spec, and run it again. Complete. Migrated twelve tables. The status tells you it failed. The logs tell you why.\n\nScenario Round: real Kubernetes interview scenarios, broken and fixed live.\n#kubernetes #k8s #devops",
+  "yt_tags": [
+    "kubernetes job failed",
+    "backofflimit",
+    "kubectl logs",
+    "kubernetes interview questions",
+    "k8s troubleshooting",
+    "devops interview"
+  ],
+  "first_comment": "What do you check first when a Job fails? 👇 I reply to every comment.\n\nA new Kubernetes scenario every few days. Follow so you don't miss it 🔔"
+}

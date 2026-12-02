@@ -1,0 +1,13 @@
+{
+  "episode": "AV10-agent-delete-powers",
+  "ig_caption": "Avoid giving an AI agent delete powers.\n\nAn agent that can delete, restart or pay will, eventually, do it at the wrong moment.\n\nNot because it's evil. Because it misread one instruction, or one tool result.\n\nDo this instead. Read-only tools by default.\n\nA human approval step for anything destructive.\n\nAnd put that rule in code, not in the prompt. A prompt can be talked around. Code can't.\n\nSave this, and send it to someone who needs it.\n\n#ai #genai #techcareers #devops #aitips",
+  "yt_title": "Never give an AI agent delete powers | Avoid This #10",
+  "yt_description": "Avoid giving an AI agent delete powers. An agent that can delete, restart or pay will, eventually, do it at the wrong moment. Not because it's evil. Because it misread one instruction, or one tool result. Do this instead. Read-only tools by default. A human approval step for anything destructive. And put that rule in code, not in the prompt. A prompt can be talked around. Code can't.\n\nAvoid This: what is absolutely avoidable in the AI era, one thing at a time.\n#ai #genai #techcareers",
+  "yt_tags": [
+    "ai agent safety",
+    "agent guardrails",
+    "ai security",
+    "human in the loop"
+  ],
+  "first_comment": "What's the riskiest tool you'd give an agent? 👇 I reply to every comment.\n\nOne thing to avoid in the AI era, every few days. Follow so you don't miss the next one 🔔"
+}

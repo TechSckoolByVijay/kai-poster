@@ -1,0 +1,30 @@
+name: Daily metrics snapshot
+on:
+  schedule:
+    - cron: "30 18 * * *"   # 00:00 IST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: poster
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet yt-dlp
+      - run: python metrics.py
+      - name: Save snapshot
+        run: |
+          git config user.name "kai-poster"
+          git config user.email "kai-poster@users.noreply.github.com"
+          git add metrics
+          git diff --cached --quiet || git commit -m "Metrics $(date +%F) [skip ci]"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

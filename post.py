@@ -66,7 +66,10 @@ def post_youtube(mp4, m, privacy):
     if not creds.valid:
         creds.refresh(Request())
     yt = build("youtube", "v3", credentials=creds)
-    desc = m["yt_description"]
+    # YouTube rejects "<" and ">" in titles/descriptions (invalidDescription), e.g. "<none>".
+    no_angle = str.maketrans({"<": "‹", ">": "›"})
+    desc = m["yt_description"].translate(no_angle)
+    m = {**m, "yt_title": m["yt_title"].translate(no_angle)}
     if "#shorts" not in desc.lower():
         desc = (desc + "\n\n#Shorts").strip()
     req = yt.videos().insert(

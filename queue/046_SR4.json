@@ -1,0 +1,17 @@
+{
+  "episode": "SR4-sed-replace-all",
+  "ig_caption": "Replace EVERY \"dev\" with \"prod\" in a config file. A question I once fumbled in an interview 😅\n\nReal run: sed 's/dev/prod/' app.conf\n→ only the FIRST match on each line changed\n→ /var/log/dev and dlq=dev-jobs-dlq are still dev\n\nsed replaces the first match per line, unless you tell it otherwise.\n\nThe fix is one letter: g, for global.\nsed 's/dev/prod/g' app.conf → every match changes.\n\nAnd preview it before you edit the file in place with -i.\n\nSend this to someone who writes shell scripts 👇\n\n#linux #bash #devops #sre #techinterview",
+  "yt_title": "sed replace all occurrences (the g flag) | Scenario Round #4",
+  "yt_description": "Real terminal run: sed 's/dev/prod/' only replaces the first match on each line. Add the g (global) flag to replace every occurrence: sed 's/dev/prod/g' file. Preview first, then edit in place with sed -i.\n\nScenario Round: real DevOps interview scenarios, broken and fixed live.\n#linux #bash #devops",
+  "yt_tags": [
+    "sed replace all",
+    "sed global flag",
+    "sed g flag",
+    "sed replace string in file",
+    "linux interview questions",
+    "bash",
+    "devops interview",
+    "shell scripting"
+  ],
+  "first_comment": "What's your favourite one-line sed or awk trick? 👇 I reply to every comment.\n\nA new Kubernetes / DevOps scenario every few days. Follow so you don't miss it 🔔"
+}

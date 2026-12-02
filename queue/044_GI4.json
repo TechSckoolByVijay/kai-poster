@@ -1,0 +1,18 @@
+{
+  "episode": "GI4-llm-provider-down",
+  "ig_caption": "Your LLM provider goes down. What does your user see? 🤖💥\n\nReal demo of a naive app: a raw stack trace, shown to every customer. And no alert.\n\nA strong interview answer has 4 parts:\n✅ a timeout, so requests don't hang\n✅ a fallback: another model or a calm message\n✅ a counter on every failure, so monitoring wakes someone up\n✅ a circuit breaker, so you stop hammering a provider that's down\n\nSame outage, fixed: a polite answer, and a number the team can alert on.\n\nTreat the model like any other dependency.\n\nHow does YOUR app handle it? 👇\n\n#genai #llmops #devops #sre #techinterview",
+  "yt_title": "LLM provider down? The interview answer | GenAI Interview #4",
+  "yt_description": "GenAI interview question for DevOps: your LLM provider goes down, what does the user see? Real demo: a naive app returns a raw stack trace (HTTP 500) to users with no alert. Strong answer: timeout, fallback model or message, failure counter for monitoring, circuit breaker. Fixed demo: polite fallback answer and an llm_errors metric to alert on.\n\nGenAI Interview: real GenAI questions for DevOps engineers.\n#genai #llmops #devops",
+  "yt_tags": [
+    "llm outage",
+    "llm fallback",
+    "circuit breaker",
+    "genai interview questions",
+    "llmops",
+    "ai reliability",
+    "devops genai",
+    "openai down",
+    "ai app monitoring"
+  ],
+  "first_comment": "Has your AI provider gone down in production? What did your users see? 👇 I reply to every comment.\n\nA GenAI interview question every few days. Follow so you don't miss the next one 🔔"
+}

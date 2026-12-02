@@ -1,0 +1,18 @@
+{
+  "episode": "DR4-millions-ask-ai",
+  "ig_caption": "Millions ask an AI chatbot at the same moment. Why doesn't it crash? 🤖\n\nAnswer it in layers:\n1️⃣ a load balancer spreads requests across many GPU servers\n2️⃣ rate limits per user, so one script can't eat everyone's capacity\n3️⃣ a queue in front of the models, so a spike waits seconds instead of crashing\n4️⃣ autoscaling adds capacity as the queue grows\n\nStill too much? Degrade gracefully: a busy message, not an error page.\n\nSpread. Limit. Queue. Scale. Degrade.\n\nSave this for your next system design round 👇\n\n#systemdesign #genai #devops #scalability #techinterview",
+  "yt_title": "How AI chatbots handle millions of users | System Design Round #4",
+  "yt_description": "System design interview question: millions of users ask an AI chatbot at once, why doesn't it crash? A layered answer: load balancing across GPU servers, per-user rate limits, a queue in front of the models, autoscaling on queue depth, and graceful degradation (a busy message, not an error page). Generic design pattern, not any specific company's internals.\n\nSystem Design Round: real design-round questions, answered in under a minute.\n#systemdesign #genai",
+  "yt_tags": [
+    "system design interview",
+    "llm serving",
+    "ai at scale",
+    "rate limiting",
+    "load balancing",
+    "queue",
+    "autoscaling",
+    "graceful degradation",
+    "genai system design"
+  ],
+  "first_comment": "Which layer would break first in YOUR AI app? 👇 I reply to every comment.\n\nA new design round every few days. Follow so you don't miss it 🔔"
+}

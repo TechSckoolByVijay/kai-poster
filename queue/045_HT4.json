@@ -1,0 +1,16 @@
+{
+  "episode": "HT4-crashloopbackoff",
+  "ig_caption": "\"Your pod is in CrashLoopBackOff. What do you do?\" Which answer gets hired? 🤔\n\nA: \"I'd delete the pod and let it come back.\"\n\nB: \"First the logs from the crash: --previous. Then describe, for the exit code and events. Then the probes and the config.\"\n\nIt's B.\n❌ deleting a crash loop just restarts the crash\n✅ B debugs in order, and that order is what the interviewer is listening for:\n1. kubectl logs --previous\n2. kubectl describe pod\n3. probes + config\n\nComment A or B 👇\n\n#kubernetes #k8s #devops #interviewtips #techinterview",
+  "yt_title": "CrashLoopBackOff: best interview answer | Hire This Answer? #4",
+  "yt_description": "Kubernetes interview question: \"Your pod is in CrashLoopBackOff, what do you do?\" A deletes the pod. B debugs in order: kubectl logs --previous, kubectl describe pod (exit code, events), then probes and config. Deleting just restarts the crash; the order is the answer.\n\nHire This Answer?: two answers to one interview question, you pick.\n#kubernetes #k8s #devops",
+  "yt_tags": [
+    "crashloopbackoff",
+    "kubernetes interview questions",
+    "kubectl logs previous",
+    "kubernetes troubleshooting",
+    "devops interview",
+    "k8s debugging",
+    "interview answers"
+  ],
+  "first_comment": "What's the most surprising cause of a CrashLoopBackOff you've seen? 👇 I reply to every comment.\n\nNew \"Hire This Answer?\" every few days. Follow so you don't miss it 🔔"
+}

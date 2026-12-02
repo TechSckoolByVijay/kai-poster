@@ -1,0 +1,17 @@
+{
+  "episode": "SR5-daemonset-statefulset",
+  "ig_caption": "DaemonSet or StatefulSet? A real interview question. Both, live on a cluster ⚙️\n\nDaemonSet: one pod on every node. One node here, so one log agent. Add a node and it gets one automatically.\n\nStatefulSet: fixed names, db-0 and db-1.\nReal run: I delete db-0 → it comes back as db-0, and the data on its volume (order-42) is still there.\n\n✅ something on every node (log agents, monitoring)? DaemonSet\n✅ a database that needs a stable identity? StatefulSet\n\nSend this to someone with a Kubernetes interview coming up.\n\n#kubernetes #k8s #devops #sre #techinterview",
+  "yt_title": "DaemonSet vs StatefulSet, shown live | Scenario Round #5",
+  "yt_description": "Kubernetes interview question: DaemonSet or StatefulSet? Real run on a local kind cluster: the DaemonSet runs one log-agent pod per node; the StatefulSet gives pods fixed names (db-0, db-1). Deleting db-0 brings it back as db-0 with the same persistent volume (data still there). Use DaemonSet for per-node agents, StatefulSet for stable identity like databases.\n\nScenario Round: real Kubernetes interview scenarios, shown live.\n#kubernetes #k8s #devops",
+  "yt_tags": [
+    "daemonset vs statefulset",
+    "daemonset",
+    "statefulset",
+    "kubernetes interview questions",
+    "kubernetes workloads",
+    "persistent volume",
+    "k8s",
+    "devops interview"
+  ],
+  "first_comment": "What runs as a DaemonSet in your clusters? 👇 I reply to every comment.\n\nA new Kubernetes / DevOps scenario every few days. Follow so you don't miss it 🔔"
+}

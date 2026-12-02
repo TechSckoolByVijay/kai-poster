@@ -1,0 +1,18 @@
+{
+  "episode": "DR5-disaster-recovery",
+  "ig_caption": "How do you achieve disaster recovery for your application? A real interview question 🌩️\n\nStart with two numbers, not tools:\n📌 RPO: how much data can you afford to lose? 5 minutes? A day?\n📌 RTO: how long can you be down?\n\nThose two numbers decide the design:\n→ backups: hours\n→ replication: minutes\n→ a second region, ready to take over: near zero\n\nThen the part most people skip: test it. A restore you've never practiced is a hope, not a plan.\n\nRPO. RTO. Design. Drill.\n\nSave this for your next system design round 👇\n\n#systemdesign #disasterrecovery #devops #sre #cloud",
+  "yt_title": "Disaster recovery answer: RPO and RTO | System Design Round #5",
+  "yt_description": "System design interview question: how do you achieve disaster recovery? Start with RPO (how much data you can lose) and RTO (how long you can be down). They decide the design: backups for hours, replication for minutes, a warm second region for near zero. Then test restores regularly.\n\nSystem Design Round: real design-round questions, answered in under a minute.\n#systemdesign #disasterrecovery",
+  "yt_tags": [
+    "disaster recovery",
+    "rpo rto",
+    "rpo vs rto",
+    "system design interview",
+    "high availability",
+    "backup and restore",
+    "multi region",
+    "sre interview",
+    "cloud architecture"
+  ],
+  "first_comment": "When did your team last actually test a restore? 👇 I reply to every comment.\n\nA new design round every few days. Follow so you don't miss it 🔔"
+}

@@ -1,0 +1,17 @@
+{
+  "episode": "GI5-monitor-llm-calls",
+  "ig_caption": "How do you monitor LLM calls in production? A real interview question 🤖\n\nLogs alone won't do it. An LLM app needs tracing.\n\nEvery request becomes a trace. Each step inside it: the prompt, the model call, the tool calls, with latency and tokens.\n\nReal trace from a local Langfuse: one request failed, and you can see exactly which step: the tool call returned an error.\n\nThen watch 3 numbers per agent:\n✅ latency: do users wait?\n✅ tokens: that's your bill\n✅ flagged runs: where to look first\n\nTrace every call. Alert on the three numbers.\n\n#llmops #genai #observability #devops #techinterview",
+  "yt_title": "How to monitor LLM calls in production | GenAI Interview #5",
+  "yt_description": "GenAI interview question: how do you monitor LLM calls in production? Use tracing, not just logs: every request becomes a trace with each step (prompt, model call, tool calls), latency and tokens. Real local Langfuse trace shows a failed tool call. Then watch three numbers per agent: latency, tokens, flagged runs.\n\nGenAI Interview: real GenAI questions for DevOps engineers.\n#llmops #genai #observability",
+  "yt_tags": [
+    "llm monitoring",
+    "llm observability",
+    "langfuse",
+    "llm tracing",
+    "llmops",
+    "genai interview questions",
+    "ai agent monitoring",
+    "devops genai"
+  ],
+  "first_comment": "What do you use to monitor your LLM apps today? 👇 I reply to every comment.\n\nA GenAI interview question every few days. Follow so you don't miss the next one 🔔"
+}

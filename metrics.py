@@ -19,7 +19,8 @@ from pathlib import Path
 HERE = Path(__file__).parent
 CHANNEL = "https://www.youtube.com/@kai.osei1997"
 IG = "https://graph.instagram.com/v23.0/"
-METRICS = "reach,views,likes,comments,saved,shares,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time"
+BASIC = "reach,views,likes,comments,saved,shares,total_interactions"
+METRICS = BASIC + ",ig_reels_avg_watch_time,ig_reels_video_view_total_time"   # Reels only; carousels get BASIC
 
 
 def ig(path, **q):
@@ -48,7 +49,7 @@ def instagram(eps):
     out = {"followers": me.get("followers_count"), "media_count": me.get("media_count"), "reels": []}
     media = ig("me/media", fields="id,timestamp,permalink,like_count,comments_count,media_product_type", limit=100)
     for m in media.get("data", []):
-        ins = ig(m["id"] + "/insights", metric=METRICS)
+        ins = ig(m["id"] + "/insights", metric=METRICS if m.get("media_product_type") == "REELS" else BASIC)
         vals = {d["name"]: d["values"][0]["value"] for d in ins.get("data", [])}
         out["reels"].append({"id": m["id"], "episode": eps.get(m["id"], (None,))[0], "timestamp": m["timestamp"],
                              "permalink": m.get("permalink"), **vals, **({"error": ins["error"]} if "error" in ins else {})})

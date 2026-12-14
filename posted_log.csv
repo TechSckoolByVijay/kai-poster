@@ -179,3 +179,5 @@ time,file,platform,result
 2026-12-13T00:11:14,033_DR1.mp4,instagram_comment,"comment id 17965548180290452"
 2026-12-14T11:20:33,034_IS2.mp4,youtube,"https://youtube.com/shorts/IxisR-SPkS8"
 2026-12-14T11:20:35,034_IS2.mp4,instagram,"FAILED {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AfqSssdag1pkM2AwOLdLVWg\"}}"
+2026-12-15T01:19:51,034_IS2.mp4,instagram,"instagram media id 17924073402521733"
+2026-12-15T01:19:54,034_IS2.mp4,instagram_comment,"comment id 18119337473164648"

@@ -1,38 +1,53 @@
 {
- "taken_at": "2026-12-17T00:31:37+00:00",
+ "taken_at": "2026-12-17T22:24:18+00:00",
  "instagram": {
   "followers": 10,
-  "media_count": 71,
+  "media_count": 72,
   "reels": [
    {
-    "id": "17995316445094490",
-    "episode": "036_HT2",
-    "timestamp": "2026-12-16T22:44:20+0000",
-    "permalink": "https://www.instagram.com/reel/DhBtFUxiFJt/",
-    "reach": 7,
-    "views": 9,
+    "id": "18366302659223370",
+    "episode": "037_SR2",
+    "timestamp": "2026-12-17T19:54:11+0000",
+    "permalink": "https://www.instagram.com/reel/DhD-ZtQBb2Y/",
+    "reach": 5,
+    "views": 5,
     "likes": 0,
     "comments": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 1306,
-    "ig_reels_video_view_total_time": 9148
+    "ig_reels_avg_watch_time": 7394,
+    "ig_reels_video_view_total_time": 36971
+   },
+   {
+    "id": "17995316445094490",
+    "episode": "036_HT2",
+    "timestamp": "2026-12-16T22:44:20+0000",
+    "permalink": "https://www.instagram.com/reel/DhBtFUxiFJt/",
+    "reach": 42,
+    "views": 45,
+    "likes": 1,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 4021,
+    "ig_reels_video_view_total_time": 164891
    },
    {
     "id": "18118347650038173",
     "episode": "035_GI2",
     "timestamp": "2026-12-15T23:34:19+0000",
     "permalink": "https://www.instagram.com/reel/Dg_OAMwtgyX/",
-    "reach": 116,
-    "views": 136,
+    "reach": 117,
+    "views": 141,
     "likes": 0,
     "comments": 1,
     "saved": 1,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 4360,
-    "ig_reels_video_view_total_time": 523267
+    "ig_reels_avg_watch_time": 4478,
+    "ig_reels_video_view_total_time": 541849
    },
    {
     "id": "17924073402521733",
@@ -127,15 +142,15 @@
     "episode": "029_IS1",
     "timestamp": "2026-12-08T04:33:59+0000",
     "permalink": "https://www.instagram.com/reel/DgrJ8JOBoxp/",
-    "reach": 105,
-    "views": 122,
+    "reach": 106,
+    "views": 123,
     "likes": 1,
     "comments": 1,
     "saved": 1,
     "shares": 3,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 8452,
-    "ig_reels_video_view_total_time": 904453
+    "ig_reels_avg_watch_time": 8377,
+    "ig_reels_video_view_total_time": 904745
    },
    {
     "id": "18143767720625671",
@@ -1021,21 +1036,21 @@
     "episode": null,
     "timestamp": "2026-10-13T17:02:11+0000",
     "permalink": "https://www.instagram.com/reel/DecTBa3K4vz/",
-    "error": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AMSTTy1DIpon6BZA4rJ_A9O\"}}"
+    "error": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"A9PLfVKlC0uysOlrbAy0fmQ\"}}"
    },
    {
     "id": "18209583808368119",
     "episode": null,
     "timestamp": "2026-10-11T16:44:01+0000",
     "permalink": "https://www.instagram.com/reel/DeXHWp6q1ik/",
-    "error": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"A9XSRzJG0vP6_gHbY2FktSB\"}}"
+    "error": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"Ab-GW0NN8GZP0Fw4Fzm_vMv\"}}"
    },
    {
     "id": "18396402466201135",
     "episode": null,
     "timestamp": "2026-10-08T07:57:05+0000",
     "permalink": "https://www.instagram.com/reel/DeOct0PKaZE/",
-    "error": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"ANorS2xHVgbQvghG5mb7-Mb\"}}"
+    "error": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AmiL2gAeOjTuJw0lGCT7LF4\"}}"
    }
   ]
  },

@@ -1,23 +1,38 @@
 {
- "taken_at": "2026-12-22T00:57:41+00:00",
+ "taken_at": "2026-12-22T23:28:29+00:00",
  "instagram": {
-  "followers": 10,
-  "media_count": 76,
+  "followers": 11,
+  "media_count": 77,
   "reels": [
    {
-    "id": "18136668151818030",
-    "episode": "041_HT3",
-    "timestamp": "2026-12-21T22:43:36+0000",
-    "permalink": "https://www.instagram.com/reel/DhOk8nUMxwW/",
-    "reach": 19,
-    "views": 21,
+    "id": "18172533589489073",
+    "episode": "042_SR3",
+    "timestamp": "2026-12-22T20:59:52+0000",
+    "permalink": "https://www.instagram.com/reel/DhQ95FlOlW3/",
+    "reach": 22,
+    "views": 30,
     "likes": 0,
     "comments": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 3369,
-    "ig_reels_video_view_total_time": 64021
+    "ig_reels_avg_watch_time": 4295,
+    "ig_reels_video_view_total_time": 98787
+   },
+   {
+    "id": "18136668151818030",
+    "episode": "041_HT3",
+    "timestamp": "2026-12-21T22:43:36+0000",
+    "permalink": "https://www.instagram.com/reel/DhOk8nUMxwW/",
+    "reach": 79,
+    "views": 85,
+    "likes": 0,
+    "comments": 1,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 2954,
+    "ig_reels_video_view_total_time": 236386
    },
    {
     "id": "18142503625637370",
@@ -39,45 +54,45 @@
     "episode": "039_IS3",
     "timestamp": "2026-12-19T19:15:57+0000",
     "permalink": "https://www.instagram.com/reel/DhJDn5DBGWS/",
-    "reach": 105,
-    "views": 116,
+    "reach": 106,
+    "views": 117,
     "likes": 0,
     "comments": 1,
     "saved": 0,
     "shares": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 2410,
-    "ig_reels_video_view_total_time": 260308
+    "ig_reels_avg_watch_time": 2417,
+    "ig_reels_video_view_total_time": 263528
    },
    {
     "id": "17975029676962082",
     "episode": "038_DR2",
     "timestamp": "2026-12-18T19:59:38+0000",
     "permalink": "https://www.instagram.com/reel/DhGj1Otz04p/",
-    "reach": 7,
-    "views": 7,
+    "reach": 8,
+    "views": 8,
     "likes": 0,
     "comments": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 1102,
-    "ig_reels_video_view_total_time": 7714
+    "ig_reels_avg_watch_time": 1255,
+    "ig_reels_video_view_total_time": 10044
    },
    {
     "id": "18366302659223370",
     "episode": "037_SR2",
     "timestamp": "2026-12-17T19:54:11+0000",
     "permalink": "https://www.instagram.com/reel/DhD-ZtQBb2Y/",
-    "reach": 77,
-    "views": 89,
+    "reach": 78,
+    "views": 90,
     "likes": 0,
     "comments": 1,
     "saved": 4,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 10294,
-    "ig_reels_video_view_total_time": 772090
+    "ig_reels_avg_watch_time": 10179,
+    "ig_reels_video_view_total_time": 773646
    },
    {
     "id": "17995316445094490",
@@ -1096,21 +1111,21 @@
     "episode": null,
     "timestamp": "2026-10-13T17:02:11+0000",
     "permalink": "https://www.instagram.com/reel/DecTBa3K4vz/",
-    "error": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"A-EdiUUw_sZq9ze2Yj_ljbL\"}}"
+    "error": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AZq_ykTD8AA3QacuhyFcHNS\"}}"
    },
    {
     "id": "18209583808368119",
     "episode": null,
     "timestamp": "2026-10-11T16:44:01+0000",
     "permalink": "https://www.instagram.com/reel/DeXHWp6q1ik/",
-    "error": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"Ab0Jc_jjw4dpzM0ECzZyWLY\"}}"
+    "error": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AWYFXOHAXdlI3mhRuMkzyLu\"}}"
    },
    {
     "id": "18396402466201135",
     "episode": null,
     "timestamp": "2026-10-08T07:57:05+0000",
     "permalink": "https://www.instagram.com/reel/DeOct0PKaZE/",
-    "error": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AqA_QmMFQOc8wirt9NVU8B_\"}}"
+    "error": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AGLNGYv6D8WhytjxYOVKwk8\"}}"
    }
   ]
  },
@@ -1331,7 +1346,11 @@
     "id": "PCCkAvAlEcI",
     "episode": "011c_HA3",
     "title": "The 6 parts of every AI agent harness #aiagents",
-    "views": null
+    "views": 98,
+    "likes": 2,
+    "comments": null,
+    "duration": 45,
+    "upload_date": "20261030"
    },
    {
     "id": "jFpAhHYZkEM",
